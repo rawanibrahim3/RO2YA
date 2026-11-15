@@ -1,0 +1,4 @@
+.env
+known_faces/*.jpg
+known_faces/*.png
+__pycache__/

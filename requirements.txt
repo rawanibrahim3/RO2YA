@@ -1,0 +1,11 @@
+# requirements.txt
+# Core dependencies for the Smart Glasses AI System
+
+google-genai
+pillow
+opencv-python
+numpy
+edge-tts
+requests
+sounddevice
+SpeechRecognition
